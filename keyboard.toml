@@ -5,7 +5,7 @@ product_name = "MacroNumpad"
 vendor_id = 0x4c4b
 product_id = 0x4643
 manufacturer = "Hoser"
-chip = "esp32c3"
+chip = "esp32s3"
 serial_number = "numpad-v1"
 
 [matrix]
