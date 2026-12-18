@@ -8,12 +8,17 @@ manufacturer = "Hoser"
 chip = "esp32s3"
 serial_number = "numpad-v1"
 
+[host]
+vial_enabled = false
+rynk_enabled = true
+
 [matrix]
 # Row and col pins are mandatory
 row_pins = ["GPIO13", "GPIO12", "GPIO11", "GPIO10", "GPIO9", "GPIO8"]
 col_pins = ["GPIO1", "GPIO2", "GPIO3", "GPIO4", "GPIO5", "GPIO6"]
 # RMK uses col2row as the default matrix diode direction, if you want to use a row2col matrix, add `row2col = true`
 # row2col = true
+bootmagic = [0, 3]
 
 [layout]
 rows = 6
